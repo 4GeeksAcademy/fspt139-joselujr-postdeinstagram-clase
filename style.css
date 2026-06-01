@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #3a3030;
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.post{
+    width: 450px;
+    background: white;
+    border: 1px solid #ddd;
+}
+
+.post-header{
+    padding: 12px;
+}
+
+.menu{
+    display: flex;
+    align-items: center;
+}
+
+.menu .fa-html5{
+    font-size: 30px;
+    margin-right: 10px;
+}
+
+.menu h3{
+    font-size: 14px;
+    line-height: 1.2;
+}
+
+.menu .fa-bars{
+    margin-left: auto;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.post-image img{
+    width: 100%;
+    display: block;
+}
+
+.post-body{
+    padding: 12px;
+}
+
+.post-icons{
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.post-icons i{
+    font-size: 24px;
+    margin-right: 12px;
+    cursor: pointer;
+}
+
+.post-icons .fa-bookmark{
+    margin-left: auto;
+    margin-right: 0;
+}
+
+.post-body p{
+    margin-bottom: 12px;
+    font-size: 14px;
+    line-height: 1.5;
+}
